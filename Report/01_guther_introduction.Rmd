@@ -13,41 +13,36 @@ bibliography: references.bib
 Being a researcher is a profession that not many can occupy. For it to
 work in a society, researchers compete over actual and artificially
 limited resources such as number of jobs and grant money but also
-publications in prestigious journals. While the assessment of the
+publications in prestigious journals [@berenbaum2019], [@kwiek2021],[@taubert2016]. While the assessment of the
 quality of research, institutions, and researchers is a substantial part
-of the system, the assessment is not rewarded. Instead, research quality
-assessment often uses shortcuts such as the number and type of
+of the system, the assessment is not rewarded. Peer review of individual papers is relying on volunteer experts and is sometimes seen as a duty for every researcher who published in a peer reviewed journal before [@ali2016], [@tautz2025]. The quality assessment of journals is the responsibility of the author who wants to submit their work, the library choosing which journals to subscribe to, or the bibliographic database deciding which journals to index.Initiatives, publically or donation funded, try to warn the scientific community of predatory or hijacked journals (https://retractionwatch.com/the-retraction-watch-hijacked-journal-checker/; https://thinkchecksubmit.org/).  Instead of scrumptious evalutation using clearly defined criteria, research quality
+assessment of authors often uses shortcuts such as their  number and type of
 publications, the prestige of the country that they are living in, the
 prestige of the institution that they work at, or the number of
 citations of their research or the journals that they published their
-research in. The most prominent assessment tool is the Journal Impact Factor (JIF). The JIF of an academic journal is a
+research in. The most prominent assessment tool is the Journal Impact Factor (JIF) [@berenbaum2019, @kwiek2021, @taubert2016]. The JIF of an academic journal is a
 proprietary value owned by the data analytics business Clarivate and
 based on their literature database "Web of Science". It is not openly
-available but has to be purchased (the costs for a university to access
-the Web of Science are around EUR 100,000 per year), and most
-importantly, its computation violates basic statistical assumptions
-(since it is the arithmetic mean for a heavily skewed distribution) and
-it not suited as a proxy for quality [@Simons2008]. Past studies could
+available but has to be purchased. The costs for a university to access
+the Web of Science vary and are individually bargained for each institution. Costs around EUR 100,000 per year are not unusual, US data points in a direction of closer to USD 200,000 [@brundy2025]. Most
+importantly, the JIFs computation violates basic statistical assumptions
+(since it is the arithmetic mean for a heavily skewed distribution) [@seglen1997] and
+it not suited as a proxy for quality [@simons2008, @simons2008], especially not the quality of individual journals or authors [@garfield1996, @garfield1999, @garfield2006]. Past studies could
 show that, if anything, it is negatively related to objective criteria
-of quality [@Brembs2018] and even its inventor has lamented its frequent
-misuse [@Hecht1998]. In recent years, researchers have been trying to
+of quality [@brembs2018]. Even the inventor of the JIF and the publishers of important citation indices do not recommend relying on the citation indices alone or out of context. Complementary measures should always be considered and interpretation on author or article level is not intended [@garfield1996, @garfield1999, @garfield2006]. In recent years, researchers have been trying to
 shift research assessment away from citation metrics and more heavily
-rely on qualitative criteria of research items. For example, as of March
-19, 2026, 26,997 individuals and organizations have signed the San
-Francisco Declaration on Research Assessment, which is the commitment to
-not only rely on the Journal Impact Factor [@american2012san].
+rely on qualitative criteria of research items. For example, 26,997 individuals and organizations have signed the San
+Francisco Declaration on Research Assessment (as of October 4, 2026), which includes the commitment to
+not only rely on the Journal Impact Factor [@asca2012].
 
 At the same time, scrutiny of research quality is rising with higher
-transparency requirements (e.g., code and data sharing). While
-replication had been at the core of many areas of research [@King1995],
-it was only after the majority of 100 replications in psychology failed
-[@osc2015] that the number of replications has increased drastically and
+transparency requirements (e.g., code and data sharing). Even though the importance of replicating findings for cumulative science has been emphasized in many different fields for centuries (political science: @king1995, Management: @eden2002, Physics, Chemistry, Natural Philosophy and Alchemy: @steinle2016, Psychology: @lykken1968), it was only after the majority of 100 replications in psychology failed [@openscience2015] that the number of replications has increased drastically and
 journals have become more eager to accept them across numerous
-disciplines [e.g., @nosek2013call]. While replication success and
-failure is not an indicator of research quality [e.g., @handbook], it is
+disciplines [e.g., @nosek2013]. While replication success and
+failure is not an indicator of research quality [e.g., @roseler2025], it is
 relevant when researchers build on past findings and since a high number
-of citations is predictive of the future number of citations and thus
-how many researchers may build on a published findings, the question
+of citations is predictive of the future number of citations [@mazloumian2012, @gao2024] and thus
+how many researchers may build on a published finding, the question
 arises how citation metrics and replicability are related and how
 researchers believe them to be related. Note that with replicability, we
 mean the repeated testing of a previously published claim with
@@ -57,13 +52,12 @@ reproductions. Only some of our arguments also work for reproductions and they s
 ## Should Replicability Indicate Research Quality? (Normative View)
 
 A replication does not necessarily corroborate an original study's
-quality. @handbook discuss a phenomenon-focused and a theory-focused
+quality. @roseler2025 discuss a phenomenon-focused and a theory-focused
 view: The former suggests that a failed replication could merely
 indicate limits of generalizability while the latter could disconfirm an
 entire theory. A successful replication, on the other hand, would expand
 a phenomenon's generalizability but not inform a theory since its
-generalizability to new contexts had already been assumed. Moreover,
-replication failures can be due to lack of clarity in the original
+generalizability to new contexts had already been assumed. Replication failures can be due to lack of clarity in the original
 article or lack of resources in the replication. In summary, we do not
 think that replicability should be a measure of research quality. When
 comparing fields, some involve more tacit knowledge than others so that
@@ -71,43 +65,43 @@ different rates of replicability would be observed that do not inform
 quality. Moreover, it is uncertain how stable and heterogeneous phenomena
 of interest are across research disciplines. For example, "laws of
 nature" may be more static than regularities in animal and human
-behavior, indicating that perfect replicability might even be an
+behavior which exist in the constantly changing context of culture, technology and language [@smedslund2015], indicating that perfect replicability might even be an
 unrealistic goal.
 
 ## Does Replicability Track Research Quality Empirically? (Descriptive View)
 
 So far, there have been no systematic tests that correlate research
 quality and replicability. Researchers could predict replication
-outcomes in prediction markets [e.g., @Forsell2019] so one could expect
+outcomes in prediction markets [e.g., @forsell2019] so one could expect
 that reviewers might reject articles that they believe to be
 non-replicable and high quality journals would have a relatively high
 proportion of replicable findings. At the same time, academic journals
 have been encouraged to publish research that they expect to get cited
 much. The citation culture in several areas is to provide supportive
 (often selective) evidence and with contradictory results in many areas
-[e.g., @Friese2018] and cases of citation of a null finding as
-supportive [e.g., @Hussey2026], we do not expect researchers to assess
-the replicability before choosing to cite an article. This is why have investigated the relationship between replicability and a journal-level citation metric.
+[e.g., @friese2018] and cases of citation of a null finding as
+supportive [e.g., @hussey2026], we do not expect researchers to assess
+the replicability before choosing to cite an article (but support them in doing so. For more information see https://forrt.org/annotator/, https://forrt.org/chromium-extension/, https://forrt.org/flora-zotero/). High values on citation metrics show a hogh level of prestige and trust in the published reports. This trust is based on the assumption that prestigious journals receive more submissions of high quality to choose from and provide better quality control which leads to less fraud and more robust findings being published. To test this assumption we have investigated the relationship between replicability and a journal-level citation metric in study 2.
 
 Note that while the Clarivate Journal Impact Factor is the most widely
 known citation metric, it is proprietary and not openly accessible.
 For the present study, we therefore operationalized journal-level
-citation impact using the 2-year mean citedness provided by OpenAlex
-[@priem2022openalexfullyopenindexscholarly], an open bibliometric
+citation impact using the 2-year mean citedness (OMC) provided by OpenAlex
+[@priem2022], an open bibliometric
 index. This metric is conceptually analogous to the Journal Impact
 Factor (i.e., the average number of citations received by articles
 published in a journal over the preceding two years) but is computed
-from the openly available database OpenAlex (OMC). We refered to this metric as the journal's
-impact factor in our study and  refer to it as OMC in this report. Due to the high correlation between different citation metrics, we expect our findings to be generalizable to journal-level citation metrics.
+from the openly available database OpenAlex. We referred to this metric as the journal's
+impact factor in our study and  refer to it as OpenAlex mean Citedness (OMC) in this report. Due to the high correlation between different citation metrics and found in study 1, we expect our findings to be generalizable to journal-level citation metrics.
 
 **Replicability Hypothesis**: Journal-level citation metrics are unrelated to replicability of the studies published in the respective journals.
 
 ## Is Replicability *being used as* a Measure of Research Quality?
 
-Since misuse of citation metrics is a well-documented phenomenon, we
+Since misuse of citation metrics is a well-documented phenomenon [@garfield1999 @garfield1996 @garfield2006 @simons2008 @hecht1998], we
 believe that this extends to the assessment of replicability. In our
-study, we explored how strongly this is the case for different
-groups of researchers and non-researchers. We tested how strongly this is the case for different groups of participants, including researchers at various career stages and non-researchers.
+study, we tested how strongly this is the case for different
+groups of participants, including researchers at various career stages and non-researchers. To collect data on people's predictions of replicability and to drive attention towards replication studies, we created a browser game that resembles the popular guessthcorrelation.com [@wagih2015]. That is, the style is pixelated, there are sounds for correct and wrong answers, players' scores will be ranked on a leaderboard, players get a certificate that they can share with others on social media, and it can be played with keyboard, mouse, or on smartphones. Players are presented the title, abstract, and in 50% of the cases the IF of the journal that published the study and guess if the study could be successfully replicated or not. The database for these pairs of original studies and their replications was the FORRT Library of Replication Attempts (FLoRA) which now consists of over 2,000 pairs of reproduction or replication studies including their coded result (e. g., success, failure, mixed) and an outcome quote. The database is updated daily and available at https://github.com/forrtproject/FReD-data.
 
 **General Prediction Hypothesis**: Participants rely on journal-level citation impact
 to predict replicability, and this reliance varies by career stage and
@@ -125,7 +119,7 @@ three-way interaction).
 
 Beyond testing these hypotheses, a secondary aim of the present study
 was to create a pedagogical tool that raises awareness of replication
-research and the difficulty to infer replication results based on original studies. The game was designed to be used in teaching [e.g., via CC0-licensed teaching slides, @roseler2026gutherslides], exposing players to the concept of
+research and the difficulty to infer replication results based on original studies. The game was designed to be used in teaching [e.g., via CC0-licensed teaching slides, @roseler2026b], exposing players to the concept of
 replicability and to the diversity of replication outcomes across
 disciplines.
 
